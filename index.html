@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex">
+<title>Gatesi Excellence Academy — Fee Payment Commitment</title>
+<meta name="description" content="Gatesi Excellence Academy parent fee payment commitment signing form.">
+<link rel="icon" href="assets/logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Dancing+Script:wght@600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="topbar">
+  <div class="topbar-inner">
+    <div class="brand">
+      <img src="assets/logo.png" alt="Gatesi Excellence Academy logo" class="brand-logo">
+      <div class="brand-text">
+        <strong>Gatesi Excellence Academy</strong>
+        <span data-i18n="schoolLevel">Nursery &amp; Primary School</span>
+      </div>
+    </div>
+    <div class="lang-switch" role="group" aria-label="Language">
+      <button type="button" data-lang="en">English</button>
+      <span>|</span>
+      <button type="button" data-lang="rw">Ikinyarwanda</button>
+    </div>
+  </div>
+</header>
+
+<main>
+<!-- ================= PARENT VIEW ================= -->
+<section id="parentView" class="view">
+  <div class="doc-head card">
+    <img src="assets/logo.png" alt="" class="doc-logo">
+    <h1 data-i18n="docTitle">Fee Payment Commitment Letter</h1>
+    <p class="doc-sub" data-i18n="docSubtitle">Academic Year 2026–2027 · Official Parent Commitment</p>
+  </div>
+
+  <div id="signedBanner" class="signed-banner hidden" role="status">
+    <span class="check">✓</span> <span data-i18n="signedBanner">Commitment signed successfully</span>
+  </div>
+
+  <!-- Receipt (shown after signing) -->
+  <section id="receiptSection" class="card receipt hidden" aria-live="polite">
+    <div class="receipt-head">
+      <img src="assets/logo.png" alt="" class="receipt-logo">
+      <div>
+        <h2>GATESI EXCELLENCE ACADEMY</h2>
+        <p class="muted small">Gako, Masaka, Kicukiro, Kigali, Rwanda · P.O. Box 5536 Kigali</p>
+        <p class="muted small">Tel/WhatsApp: +250 788 759 414 / +250 796 596 158 · gatesiexcellenceacademy@gmail.com</p>
+      </div>
+      <div class="stamp" data-i18n="stampSigned">SIGNED</div>
+    </div>
+    <h3 class="receipt-title" data-i18n="receiptTitle">Signed Fee Payment Commitment Receipt</h3>
+    <dl class="receipt-grid" id="receiptGrid"></dl>
+    <div class="receipt-statement" id="receiptStatement"></div>
+    <div class="receipt-sign">
+      <div>
+        <p class="label" data-i18n="parentSignature">Parent / Guardian Signature</p>
+        <img id="receiptSigImg" alt="Parent signature" class="sig-img">
+        <p class="sig-name" id="receiptSigName"></p>
+      </div>
+      <div class="receipt-meta">
+        <p><span class="label" data-i18n="reference">Reference</span><br><strong id="receiptRef"></strong></p>
+        <p><span class="label" data-i18n="signedAt">Signed on</span><br><strong id="receiptTime"></strong></p>
+      </div>
+    </div>
+    <p class="receipt-foot muted small" data-i18n="receiptFoot">This commitment was signed electronically by the parent/guardian named above.</p>
+  </section>
+
+  <div id="receiptActions" class="actions receipt-actions hidden">
+    <button type="button" id="btnDownload" class="btn btn-primary" data-i18n="downloadReceipt">Download Receipt Image (PNG)</button>
+    <a id="btnWhatsApp" class="btn btn-wa" target="_blank" rel="noopener" data-i18n="sendWhatsApp">Send Back on WhatsApp</a>
+    <button type="button" id="btnPrint" class="btn btn-outline" data-i18n="printReceipt">Print / Save as PDF</button>
+    <p class="hint full" data-i18n="attachHint">Tip: after downloading the receipt image, you can also attach it to your WhatsApp message to the school.</p>
+    <button type="button" id="btnEdit" class="btn btn-link full" data-i18n="editAgain">Edit and sign again</button>
+  </div>
+
+  <!-- Form -->
+  <form id="commitForm" class="form" novalidate>
+    <section class="card">
+      <h2 class="card-title" data-i18n="pupilSummary">Pupil Details</h2>
+      <div class="summary" id="summaryView">
+        <div><span class="label" data-i18n="pupilName">Pupil Full Name</span><strong id="sumPupil">—</strong></div>
+        <div><span class="label" data-i18n="className">Class / Year</span><strong id="sumClass">—</strong></div>
+        <div><span class="label" data-i18n="term">Term</span><strong id="sumTerm">—</strong></div>
+        <div class="balance-box"><span class="label" data-i18n="balance">Outstanding Balance</span><strong id="sumBalance" class="balance">—</strong></div>
+      </div>
+      <div class="grid2 hidden" id="summaryEdit">
+        <label class="field"><span data-i18n="pupilName">Pupil Full Name</span> <em>*</em>
+          <input type="text" id="inPupil" autocomplete="off" maxlength="80"></label>
+        <label class="field"><span data-i18n="className">Class / Year</span>
+          <select id="inClass">
+            <option value="">—</option>
+            <option>Baby Class (N1)</option>
+            <option>Middle Class (N2)</option>
+            <option>Top Class (N3)</option>
+            <option>P1</option><option>P2</option><option>P3</option>
+          </select></label>
+        <label class="field"><span data-i18n="balance">Outstanding Balance (RWF)</span> <em>*</em>
+          <input type="text" id="inBalance" inputmode="numeric" placeholder="50,000"></label>
+        <label class="field"><span data-i18n="term">Term</span>
+          <input type="text" id="inTerm" maxlength="40"></label>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2 class="card-title" data-i18n="parentDetails">Parent / Guardian Details</h2>
+      <div class="grid2">
+        <label class="field"><span data-i18n="parentName">Parent / Guardian Full Name</span> <em>*</em>
+          <input type="text" id="inParent" autocomplete="name" maxlength="80"></label>
+        <label class="field"><span data-i18n="parentPhone">Phone Number</span> <em>*</em>
+          <input type="tel" id="inPhone" autocomplete="tel" inputmode="tel" placeholder="07XX XXX XXX" maxlength="20"></label>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2 class="card-title" data-i18n="paymentCommitment">Payment Commitment</h2>
+      <label class="field"><span data-i18n="deadline">Payment Deadline</span> <em>*</em>
+        <input type="date" id="inDeadline"></label>
+      <div class="chips" role="group">
+        <button type="button" class="chip" data-days="7" data-i18n="plus7">+7 days</button>
+        <button type="button" class="chip" data-days="14" data-i18n="plus14">+14 days</button>
+        <button type="button" class="chip" data-days="eom" data-i18n="endOfMonth">End of Month</button>
+      </div>
+
+      <fieldset class="field">
+        <legend><span data-i18n="method">Payment Method</span> <em>*</em></legend>
+        <div class="radios">
+          <label class="radio"><input type="radio" name="method" value="momo"> <span data-i18n="momo">MTN Mobile Money</span></label>
+          <label class="radio"><input type="radio" name="method" value="bank"> <span data-i18n="bank">Bank Transfer</span></label>
+          <label class="radio"><input type="radio" name="method" value="cash"> <span data-i18n="cash">Cash at School</span></label>
+        </div>
+      </fieldset>
+
+      <label class="field"><span data-i18n="note">Note / Payment Plan (optional)</span>
+        <textarea id="inNote" rows="2" maxlength="300" data-i18n-ph="notePh" placeholder="e.g. I will pay in two installments"></textarea></label>
+    </section>
+
+    <section class="card">
+      <label class="check-row">
+        <input type="checkbox" id="inAgree">
+        <span id="agreeText"></span>
+      </label>
+
+      <div class="sig-head">
+        <h2 class="card-title" data-i18n="parentSignature">Parent / Guardian Signature</h2>
+        <div class="sig-tools">
+          <button type="button" id="btnSigMode" class="btn btn-small btn-outline" data-i18n="typeInstead">Type signature instead</button>
+          <button type="button" id="btnClearSig" class="btn btn-small btn-outline" data-i18n="clear">Clear</button>
+        </div>
+      </div>
+      <div id="sigDrawWrap" class="sig-wrap">
+        <canvas id="sigCanvas" aria-label="Signature pad"></canvas>
+        <span class="sig-placeholder" id="sigPlaceholder" data-i18n="signHere">Sign here with your finger</span>
+        <span class="sig-line"></span>
+      </div>
+      <div id="sigTypeWrap" class="sig-wrap sig-type hidden">
+        <input type="text" id="sigTyped" maxlength="60" autocomplete="off" data-i18n-ph="typeNamePh" placeholder="Type your full name">
+      </div>
+    </section>
+
+    <div id="formErrors" class="errors hidden" role="alert"></div>
+    <button type="submit" class="btn btn-primary btn-big" data-i18n="signGenerate">Confirm &amp; Sign</button>
+  </form>
+</section>
+
+<!-- ================= ADMIN VIEW ================= -->
+<section id="adminView" class="view hidden">
+  <div class="doc-head card admin-head">
+    <h1 data-i18n="adminTitle">School Admin — Parent Link Builder</h1>
+    <p class="doc-sub" data-i18n="adminSub">Create a personalized signing link for a parent and send it on WhatsApp.</p>
+  </div>
+
+  <form id="adminForm" class="card form" novalidate>
+    <div class="grid2">
+      <label class="field"><span data-i18n="pupilName">Pupil Full Name</span> <em>*</em>
+        <input type="text" id="adPupil" placeholder="Uwimana Keza" maxlength="80"></label>
+      <label class="field"><span data-i18n="className">Class / Year</span>
+        <select id="adClass">
+          <option>Baby Class (N1)</option>
+          <option>Middle Class (N2)</option>
+          <option>Top Class (N3)</option>
+          <option>P1</option><option>P2</option><option>P3</option>
+        </select></label>
+      <label class="field"><span data-i18n="balance">Outstanding Balance (RWF)</span> <em>*</em>
+        <input type="text" id="adBalance" inputmode="numeric" placeholder="50,000"></label>
+      <label class="field"><span data-i18n="parentNameOpt">Parent Name (optional)</span>
+        <input type="text" id="adParent" maxlength="80"></label>
+      <label class="field"><span data-i18n="term">Term</span>
+        <input type="text" id="adTerm" value="Term 1, 2026–2027" maxlength="40"></label>
+      <label class="field"><span data-i18n="defaultLang">Default Language of the Link</span>
+        <select id="adLang"><option value="rw">Ikinyarwanda</option><option value="en">English</option></select></label>
+      <label class="field"><span data-i18n="schoolWa">School WhatsApp Number for Replies</span>
+        <input type="tel" id="adWa" value="250788759414" inputmode="tel"></label>
+      <label class="field"><span data-i18n="msgLang">WhatsApp Message Language</span>
+        <select id="adMsgLang"><option value="bi" data-i18n="bilingual">Bilingual (Kinyarwanda + English)</option><option value="rw">Ikinyarwanda</option><option value="en">English</option></select></label>
+    </div>
+    <div id="adminErrors" class="errors hidden" role="alert"></div>
+    <button type="submit" class="btn btn-primary" data-i18n="generateLink">Generate Parent Link</button>
+  </form>
+
+  <section id="adminResult" class="card hidden">
+    <h2 class="card-title" data-i18n="generatedLink">Personalized Parent Signing Link</h2>
+    <div class="copybox"><input type="text" id="outLink" readonly></div>
+    <div class="actions">
+      <button type="button" id="btnCopyLink" class="btn btn-primary" data-i18n="copyLink">Copy Link</button>
+      <a id="btnPreview" class="btn btn-outline" target="_blank" rel="noopener" data-i18n="preview">Preview Parent Form</a>
+    </div>
+    <h2 class="card-title mt" data-i18n="waMessage">Ready-to-Send WhatsApp Message</h2>
+    <textarea id="outMsg" rows="12" readonly></textarea>
+    <div class="actions">
+      <button type="button" id="btnCopyMsg" class="btn btn-primary" data-i18n="copyMsg">Copy WhatsApp Message</button>
+      <a id="btnOpenWa" class="btn btn-wa" target="_blank" rel="noopener" data-i18n="openWa">Open in WhatsApp</a>
+    </div>
+    <p class="hint" id="copyStatus" aria-live="polite"></p>
+  </section>
+
+  <section class="card">
+    <div class="sig-head">
+      <h2 class="card-title" data-i18n="recentLinks">Recent Links Created</h2>
+      <button type="button" id="btnClearRecent" class="btn btn-small btn-outline" data-i18n="clearAll">Clear all</button>
+    </div>
+    <p class="hint" data-i18n="recentHint">Saved only in this browser on this device.</p>
+    <ul id="recentList" class="recent"></ul>
+  </section>
+
+  <p class="center"><a href="./" data-i18n="backToParent">← Back to Parent Form</a></p>
+</section>
+</main>
+
+<footer class="footer">
+  <img src="assets/logo.png" alt="" class="footer-logo">
+  <p><strong>Gatesi Excellence Academy</strong></p>
+  <p>Gako, Masaka, Kicukiro, Kigali, Rwanda · P.O. Box 5536 Kigali</p>
+  <p>Tel/WhatsApp: <a href="tel:+250788759414">+250 788 759 414</a> / <a href="tel:+250796596158">+250 796 596 158</a></p>
+  <p><a href="mailto:gatesiexcellenceacademy@gmail.com">gatesiexcellenceacademy@gmail.com</a></p>
+  <p class="admin-link"><a href="?admin=1" id="adminLink" data-i18n="schoolAdmin">School Admin</a></p>
+</footer>
+
+<div id="toast" class="toast hidden" role="status"></div>
+<script src="app.js"></script>
+</body>
+</html>
