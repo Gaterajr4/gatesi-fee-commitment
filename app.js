@@ -24,6 +24,18 @@
       className: "Class / Year",
       term: "Term",
       balance: "Outstanding Balance",
+      whoPays: "Who is promising to pay?",
+      whoPaysHint: "Tick the person or people who promise to pay. You can tick more than one.",
+      father: "Father", mother: "Mother",
+      otherPerson: "Another person promising to pay",
+      promisesToPay: "Promises to pay",
+      fatherName: "Father's Full Name", fatherPhone: "Father's Phone Number",
+      motherName: "Mother's Full Name", motherPhone: "Mother's Phone Number",
+      otherName: "Full Name", relationship: "Relationship to pupil (e.g. Guardian, Uncle, Aunt, Sponsor)",
+      relationPh: "e.g. Guardian, Uncle, Aunt, Sponsor",
+      parentsAndPayers: "Parents & Who Promises to Pay",
+      sigLabel: "Signature of the person(s) promising to pay",
+      legacyParent: "Parent on record", useAsFather: "Use as Father", useAsMother: "Use as Mother",
       parentDetails: "Parent / Guardian Details",
       parentName: "Parent / Guardian Full Name",
       parentPhone: "Phone Number",
@@ -38,10 +50,18 @@
       typeInstead: "Type signature instead", drawInstead: "Draw signature instead",
       clear: "Clear", signHere: "Sign here with your finger", typeNamePh: "Type your full name",
       signGenerate: "Confirm & Sign",
-      agree: "I, {parent}, parent/guardian of {pupil}, commit to pay the outstanding balance of {amount} on or before {date}.",
+      agree: "We/I, {parent}, commit to pay the outstanding balance of {amount} for {pupil} on or before {date}.",
       theParent: "[Parent name]", thePupil: "the pupil", theAmount: "[amount]", theDate: "[deadline date]",
       errPupil: "Please enter the pupil's full name.",
       errBalance: "Please enter the outstanding balance.",
+      errTick: "Please tick at least one person who promises to pay (Father, Mother or Another person).",
+      errFatherName: "Please enter the father's full name.",
+      errFatherPhone: "Please enter the father's phone number.",
+      errMotherName: "Please enter the mother's full name.",
+      errMotherPhone: "Please enter the mother's phone number.",
+      errOtherName: "Please enter the full name of the other person promising to pay.",
+      errRelation: "Please enter the other person's relationship to the pupil.",
+      errOtherPhone: "Please enter the phone number of the other person promising to pay.",
       errParent: "Please enter the parent/guardian full name.",
       errPhone: "Please enter a valid phone number.",
       errDeadline: "Please choose the payment deadline.",
@@ -53,7 +73,7 @@
       stampSigned: "SIGNED",
       reference: "Reference", signedAt: "Signed on",
       paymentMethod: "Payment Method", noteLabel: "Note / Payment Plan",
-      receiptFoot: "This commitment was signed electronically by the parent/guardian named above.",
+      receiptFoot: "This commitment was signed electronically by the person(s) promising to pay named above.",
       downloadReceipt: "Download Receipt Image (PNG)",
       sendWhatsApp: "Send Back on WhatsApp",
       printReceipt: "Print / Save as PDF",
@@ -64,6 +84,8 @@
       schoolAdmin: "School Admin",
       adminTitle: "School Admin — Parent Link Builder",
       adminSub: "Create a personalized signing link for a parent and send it on WhatsApp.",
+      fatherNameOpt: "Father's Name (optional)",
+      motherNameOpt: "Mother's Name (optional)",
       parentNameOpt: "Parent Name (optional)",
       defaultLang: "Default Language of the Link",
       schoolWa: "School WhatsApp Number for Replies",
@@ -90,6 +112,18 @@
       className: "Ishuri / Umwaka",
       term: "Igihembwe",
       balance: "Umwenda usigaye",
+      whoPays: "Ni nde wiyemeje kwishyura?",
+      whoPaysHint: "Shyiraho akamenyetso ku muntu cyangwa abantu biyemeje kwishyura. Ushobora gushyiraho akamenyetso ku barenze umwe.",
+      father: "Umubyeyi w'umugabo (Papa)", mother: "Umubyeyi w'umugore (Mama)",
+      otherPerson: "Undi muntu wiyemeje kwishyura",
+      promisesToPay: "Yiyemeje kwishyura",
+      fatherName: "Amazina y'Umubyeyi w'umugabo (Papa)", fatherPhone: "Telefoni ya Papa",
+      motherName: "Amazina y'Umubyeyi w'umugore (Mama)", motherPhone: "Telefoni ya Mama",
+      otherName: "Amazina yose", relationship: "Isano afitanye n'umwana (urugero: umurera, sewabo, masenge, umufasha)",
+      relationPh: "Urugero: umurera, sewabo, masenge, umufasha",
+      parentsAndPayers: "Ababyeyi n'Uwiyemeje Kwishyura",
+      sigLabel: "Umukono w'uwiyemeje / w'abiyemeje kwishyura",
+      legacyParent: "Umubyeyi wanditse ku ishuri", useAsFather: "Koresha nka Papa", useAsMother: "Koresha nka Mama",
       parentDetails: "Amakuru y'Umubyeyi / Umurera",
       parentName: "Amazina y'Umubyeyi / Umurera",
       parentPhone: "Numero ya Telefoni",
@@ -104,10 +138,18 @@
       typeInstead: "Andika umukono aho kuwushyira", drawInstead: "Shyira umukono aho kuwandika",
       clear: "Siba", signHere: "Shyira umukono hano ukoresheje urutoki", typeNamePh: "Andika amazina yawe yose",
       signGenerate: "Emeza kandi usinye",
-      agree: "Jyewe, {parent}, umubyeyi/umurera wa {pupil}, niyemeje kwishyura umwenda usigaye wa {amount} bitarenze itariki ya {date}.",
+      agree: "Twe/Jyewe, {parent}, twiyemeje kwishyura umwenda usigaye wa {amount} w'umwana {pupil} bitarenze itariki ya {date}.",
       theParent: "[Amazina y'umubyeyi]", thePupil: "umwana", theAmount: "[amafaranga]", theDate: "[itariki ntarengwa]",
       errPupil: "Andika amazina yose y'umwana.",
       errBalance: "Andika umwenda usigaye.",
+      errTick: "Shyiraho akamenyetso nibura ku muntu umwe wiyemeje kwishyura (Papa, Mama cyangwa undi muntu).",
+      errFatherName: "Andika amazina yose ya Papa.",
+      errFatherPhone: "Andika numero ya telefoni ya Papa.",
+      errMotherName: "Andika amazina yose ya Mama.",
+      errMotherPhone: "Andika numero ya telefoni ya Mama.",
+      errOtherName: "Andika amazina yose y'undi muntu wiyemeje kwishyura.",
+      errRelation: "Andika isano uwo muntu afitanye n'umwana.",
+      errOtherPhone: "Andika numero ya telefoni y'undi muntu wiyemeje kwishyura.",
       errParent: "Andika amazina yose y'umubyeyi/umurera.",
       errPhone: "Andika numero ya telefoni yemewe.",
       errDeadline: "Hitamo itariki ntarengwa yo kwishyura.",
@@ -119,7 +161,7 @@
       stampSigned: "BYASHYIZWEHO UMUKONO",
       reference: "Nimero y'Icyemezo", signedAt: "Byashyizweho umukono",
       paymentMethod: "Uburyo bwo Kwishyura", noteLabel: "Icyitonderwa / Gahunda yo kwishyura",
-      receiptFoot: "Ubu bwiyemeze bwashyizweho umukono mu buryo bw'ikoranabuhanga n'umubyeyi/umurera wavuzwe haruguru.",
+      receiptFoot: "Ubu bwiyemeze bwashyizweho umukono mu buryo bw'ikoranabuhanga n'uwiyemeje / abiyemeje kwishyura bavuzwe haruguru.",
       downloadReceipt: "Kuramo Ifoto y'Inyemezabwishyu (PNG)",
       sendWhatsApp: "Ohereza kuri WhatsApp",
       printReceipt: "Sohora / Bika nka PDF",
@@ -130,6 +172,8 @@
       schoolAdmin: "Ubuyobozi bw'Ishuri",
       adminTitle: "Ubuyobozi bw'Ishuri — Gukora Ihuza ry'Umubyeyi",
       adminSub: "Kora ihuza ryihariye ry'umubyeyi maze uryoherereze kuri WhatsApp.",
+      fatherNameOpt: "Amazina ya Papa (si ngombwa)",
+      motherNameOpt: "Amazina ya Mama (si ngombwa)",
       parentNameOpt: "Amazina y'Umubyeyi (si ngombwa)",
       defaultLang: "Ururimi rw'Ihuza",
       schoolWa: "Numero ya WhatsApp y'Ishuri yo Gusubiza",
@@ -162,6 +206,29 @@
   if (schoolWa.length < 9) schoolWa = SCHOOL.wa;
 
   var state = { pupil: "", cls: "", balance: null, term: DEFAULT_TERM, editable: false };
+  var legacyParent = null;
+  function showLegacyHint() {
+    var box = $("legacyHint");
+    if (!legacyParent) { if (box) box.remove(); return; }
+    if (!box) {
+      box = document.createElement("p"); box.id = "legacyHint"; box.className = "legacy-hint";
+      $("payersCard").querySelector(".hint-top").insertAdjacentElement("afterend", box);
+    }
+    box.textContent = "";
+    var span = document.createElement("span");
+    span.textContent = t("legacyParent") + ": " + legacyParent.name + (legacyParent.phone ? " · " + legacyParent.phone : "") + " ";
+    box.appendChild(span);
+    [["father", t("useAsFather")], ["mother", t("useAsMother")]].forEach(function (pair) {
+      var b = document.createElement("button"); b.type = "button"; b.className = "chip chip-small"; b.textContent = pair[1];
+      b.addEventListener("click", function () {
+        var n = pair[0] === "father" ? "inFather" : "inMother", ph = pair[0] === "father" ? "inFatherPhone" : "inMotherPhone";
+        $(n).value = legacyParent.name; if (legacyParent.phone && !$(ph).value) $(ph).value = legacyParent.phone;
+        $(pair[0] === "father" ? "tickFather" : "tickMother").checked = true;
+        syncPayers(); updateAgree();
+      });
+      box.appendChild(b);
+    });
+  }
   var signed = null; // last signed record
   var logoImg = new Image(); logoImg.src = LOGO_SRC;
 
@@ -208,6 +275,16 @@
   function methodLabel(v, l) { return t(v === "momo" ? "momo" : v === "bank" ? "bank" : "cash", l); }
 
   /* ---------- language ---------- */
+  function applyLangMarks() {
+    document.querySelectorAll(".payer-fields .field > span").forEach(function (sp) {
+      var inp = sp.parentElement.querySelector("input"); if (!inp) return;
+      var card = sp.closest(".payer");
+      var req = card.classList.contains("ticked") && card.getAttribute("data-payer") !== "other";
+      var star = sp.parentElement.querySelector(".req-star");
+      if (req && !star) { star = document.createElement("em"); star.className = "req-star"; star.textContent = " *"; sp.insertAdjacentElement("afterend", star); }
+      if (!req && star) star.remove();
+    });
+  }
   function applyLang() {
     document.documentElement.lang = lang === "rw" ? "rw" : "en";
     document.querySelectorAll("[data-i18n]").forEach(function (el) { el.textContent = t(el.getAttribute("data-i18n")); });
@@ -218,6 +295,8 @@
     var al = $("adminLink");
     al.href = "?admin=1&lang=" + lang;
     updateAgree();
+    showLegacyHint();
+    applyLangMarks();
     if (signed) renderReceipt();
     if (isAdmin) renderRecent();
   }
@@ -256,12 +335,27 @@
       $("sumTerm").textContent = state.term;
       $("sumBalance").textContent = fmtAmount(b);
     }
-    if (params.get("parent")) $("inParent").value = params.get("parent").trim();
-    if (params.get("phone")) $("inPhone").value = params.get("phone").trim();
+    var qf = (params.get("father") || "").trim(), qm = (params.get("mother") || "").trim();
+    var qfp = (params.get("fatherPhone") || "").trim(), qmp = (params.get("motherPhone") || "").trim();
+    var qp = (params.get("parent") || "").trim(), qph = (params.get("phone") || "").trim();
+    legacyParent = null;
+    if (qf) $("inFather").value = qf;
+    if (qm) $("inMother").value = qm;
+    if (qfp) $("inFatherPhone").value = qfp;
+    if (qmp) $("inMotherPhone").value = qmp;
+    // Backwards compatibility with older links (?parent=...&phone=...)
+    if (qp && !qf && !qm) {
+      legacyParent = { name: qp, phone: qph };
+      showLegacyHint();
+    } else if (qph) {
+      if (qf && !qm && !qfp) $("inFatherPhone").value = qph;
+      else if (qm && !qf && !qmp) $("inMotherPhone").value = qph;
+    }
     var today = todayISO();
     $("inDeadline").min = today;
     ["inPupil", "inBalance", "inTerm", "inClass"].forEach(function (id) { $(id).addEventListener("input", updateAgree); });
-    ["inParent", "inDeadline"].forEach(function (id) { $(id).addEventListener("input", updateAgree); });
+    $("inDeadline").addEventListener("input", updateAgree);
+    initPayers();
   }
 
   function currentDetails() {
@@ -276,10 +370,71 @@
     return { pupil: state.pupil, cls: state.cls, balance: state.balance, term: state.term };
   }
 
+  /* ---------- payer ticks ---------- */
+  var PAYERS = [
+    { key: "father", tick: "tickFather", name: "inFather", phone: "inFatherPhone" },
+    { key: "mother", tick: "tickMother", name: "inMother", phone: "inMotherPhone" },
+    { key: "other", tick: "tickOther", name: "inOther", phone: "inOtherPhone", relation: "inRelation" }
+  ];
+  function syncPayers() {
+    PAYERS.forEach(function (p) {
+      var card = document.querySelector('.payer[data-payer="' + p.key + '"]');
+      card.classList.toggle("ticked", $(p.tick).checked);
+    });
+  }
+  function readPayers() {
+    var o = {};
+    PAYERS.forEach(function (p) {
+      o[p.key] = { ticked: $(p.tick).checked, name: $(p.name).value.trim(), phone: $(p.phone).value.trim() };
+      if (p.relation) o[p.key].relation = $(p.relation).value.trim();
+    });
+    return o;
+  }
+  function payerRole(key, l, relation) {
+    if (key === "father") return t("father", l);
+    if (key === "mother") return t("mother", l);
+    return t("otherPerson", l) + (relation ? " (" + relation + ")" : "");
+  }
+  function tickedList(payers) {
+    return ["father", "mother", "other"].filter(function (k) { return payers[k] && payers[k].ticked; });
+  }
+  // Names of the ticked people, for the commitment statement
+  function promiserNames(payers, l) {
+    var parts = tickedList(payers).map(function (k) {
+      var p = payers[k];
+      var role = k === "other" ? (p.relation || t("otherPerson", l)) : (k === "father" ? (l === "rw" ? "Papa" : "Father") : (l === "rw" ? "Mama" : "Mother"));
+      return p.name ? p.name + " (" + role + ")" : "";
+    }).filter(Boolean);
+    if (!parts.length && legacyParent) return legacyParent.name;
+    if (!parts.length) return "";
+    if (parts.length === 1) return parts[0];
+    return parts.slice(0, -1).join(", ") + (l === "rw" ? " na " : " and ") + parts[parts.length - 1];
+  }
+  function initPayers() {
+    PAYERS.forEach(function (p) {
+      $(p.tick).addEventListener("change", function () {
+        var k = p.key;
+        if ($(p.tick).checked && legacyParent && (k === "father" || k === "mother")) {
+          var other = k === "father" ? "mother" : "father";
+          var otherTicked = $(other === "father" ? "tickFather" : "tickMother").checked;
+          var placed = $("inFather").value.trim() === legacyParent.name || $("inMother").value.trim() === legacyParent.name;
+          if (!$(p.name).value.trim() && !placed && !otherTicked) {
+            $(p.name).value = legacyParent.name;
+            if (legacyParent.phone && !$(p.phone).value.trim()) $(p.phone).value = legacyParent.phone;
+          }
+        }
+        syncPayers(); applyLangMarks(); updateAgree();
+      });
+      $(p.name).addEventListener("input", updateAgree);
+      if (p.relation) $(p.relation).addEventListener("input", updateAgree);
+    });
+    syncPayers();
+  }
+
   function updateAgree() {
     var d = currentDetails();
     var dl = $("inDeadline").value;
-    var parent = $("inParent").value.trim();
+    var parent = promiserNames(readPayers(), lang);
     var s = t("agree")
       .replace("{parent}", parent || t("theParent"))
       .replace("{pupil}", d.pupil || t("thePupil"))
@@ -435,15 +590,28 @@
     e.preventDefault();
     document.querySelectorAll(".invalid").forEach(function (el) { el.classList.remove("invalid"); });
     var d = currentDetails();
-    var parent = $("inParent").value.trim();
-    var phone = $("inPhone").value.trim();
+    var payers = readPayers();
     var dl = $("inDeadline").value;
     var mEl = document.querySelector('input[name="method"]:checked');
     var errs = [];
     if (!d.pupil) { errs.push(t("errPupil")); if (state.editable) $("inPupil").classList.add("invalid"); }
     if (d.balance == null) { errs.push(t("errBalance")); if (state.editable) $("inBalance").classList.add("invalid"); }
-    if (parent.length < 2) { errs.push(t("errParent")); $("inParent").classList.add("invalid"); }
-    if (digits(phone).length < 9) { errs.push(t("errPhone")); $("inPhone").classList.add("invalid"); }
+    var ticked = tickedList(payers);
+    if (!ticked.length) {
+      errs.push(t("errTick"));
+      document.querySelectorAll(".payer").forEach(function (c) { c.classList.add("invalid"); });
+    }
+    function need(key, id, val, errKey, isPhone) {
+      var bad = isPhone ? digits(val).length < 9 : val.length < 2;
+      if (bad) { errs.push(t(errKey)); $(id).classList.add("invalid"); }
+    }
+    if (payers.father.ticked) { need("father", "inFather", payers.father.name, "errFatherName"); need("father", "inFatherPhone", payers.father.phone, "errFatherPhone", true); }
+    if (payers.mother.ticked) { need("mother", "inMother", payers.mother.name, "errMotherName"); need("mother", "inMotherPhone", payers.mother.phone, "errMotherPhone", true); }
+    if (payers.other.ticked) {
+      need("other", "inOther", payers.other.name, "errOtherName");
+      need("other", "inRelation", payers.other.relation, "errRelation");
+      need("other", "inOtherPhone", payers.other.phone, "errOtherPhone", true);
+    }
     if (!dl) { errs.push(t("errDeadline")); $("inDeadline").classList.add("invalid"); }
     else if (dl < todayISO()) { errs.push(t("errDeadlinePast")); $("inDeadline").classList.add("invalid"); }
     if (!mEl) { errs.push(t("errMethod")); }
@@ -456,10 +624,9 @@
     var st = stampNow();
     signed = {
       pupil: d.pupil, cls: d.cls, balance: d.balance, term: d.term,
-      parent: parent, phone: phone, deadline: dl, method: mEl.value,
+      payers: payers, parent: promiserNames(payers, lang), deadline: dl, method: mEl.value,
       note: $("inNote").value.trim(), sig: sig, sigMode: sigMode,
       ref: makeRef(), stamp: st, lang: lang,
-      statement: t("agree").replace("{parent}", parent).replace("{pupil}", d.pupil).replace("{amount}", fmtAmount(d.balance)).replace("{date}", fmtDate(dl))
     };
     renderReceipt();
     $("commitForm").classList.add("hidden");
@@ -475,8 +642,6 @@
       [t("className", l), r.cls || "—"],
       [t("term", l), r.term],
       [t("balance", l), fmtAmount(r.balance), "amt"],
-      [t("parentName", l), r.parent],
-      [t("parentPhone", l), r.phone],
       [t("deadline", l), fmtDate(r.deadline, l)],
       [t("paymentMethod", l), methodLabel(r.method, l)]
     ];
@@ -484,17 +649,55 @@
     return rows;
   }
 
+  function statementFor(r, l) {
+    return t("agree", l)
+      .replace("{parent}", promiserNames(r.payers, l) || "—")
+      .replace("{pupil}", r.pupil)
+      .replace("{amount}", fmtAmount(r.balance))
+      .replace("{date}", fmtDate(r.deadline, l));
+  }
+  function signerNames(r) {
+    return tickedList(r.payers).map(function (k) { return r.payers[k].name; }).filter(Boolean).join(" & ");
+  }
+  // Rows for the Parents & Payers block: father and mother always, other only if ticked or filled
+  function payerLines(r, l) {
+    var out = [];
+    ["father", "mother", "other"].forEach(function (k) {
+      var p = r.payers[k];
+      if (k === "other" && !p.ticked && !p.name) return;
+      out.push({ key: k, ticked: p.ticked, role: payerRole(k, l, k === "other" ? p.relation : ""), name: p.name, phone: p.phone });
+    });
+    return out;
+  }
   function renderReceipt() {
     var r = signed; if (!r) return;
     $("receiptGrid").innerHTML = receiptRows(r, lang).map(function (row) {
       return "<div><dt>" + esc(row[0]) + "</dt><dd" + (row[2] ? ' class="' + row[2] + '"' : "") + ">" + esc(row[1]) + "</dd></div>";
     }).join("");
-    $("receiptStatement").textContent = "✓ " + r.statement;
+    $("receiptPayers").innerHTML = "<h4>" + esc(t("parentsAndPayers")) + "</h4>" + payerLines(r, lang).map(function (p) {
+      var detail = [p.name || "—", p.phone].filter(Boolean).join(" · ");
+      return '<div class="rp-row' + (p.ticked ? " ticked" : "") + '"><span class="rp-box">' + (p.ticked ? "✓" : "") + '</span><span><span class="rp-role" data-promised="' + esc(t("promisesToPay")) + '">' + esc(p.role) + '</span><span class="rp-detail">' + esc(detail) + "</span></span></div>";
+    }).join("");
+    $("receiptStatement").textContent = "✓ " + statementFor(r, lang);
     $("receiptSigImg").src = r.sig;
-    $("receiptSigName").textContent = r.parent;
+    $("receiptSigName").textContent = signerNames(r);
     $("receiptRef").textContent = r.ref;
     $("receiptTime").textContent = r.stamp.date + " " + r.stamp.time + " (EAT)";
     $("btnWhatsApp").href = parentWaLink(r);
+  }
+
+  function waPayerLines(r, L) {
+    var out = [];
+    payerLines(r, L).forEach(function (p) {
+      var label;
+      if (p.key === "father") label = L === "rw" ? "Papa" : "Father";
+      else if (p.key === "mother") label = L === "rw" ? "Mama" : "Mother";
+      else label = (L === "rw" ? "Undi muntu" : "Other") + (r.payers.other.relation ? " (" + r.payers.other.relation + ")" : "");
+      var mark = p.ticked ? "☑" : "☐";
+      var suffix = p.ticked ? (L === "rw" ? " — yiyemeje kwishyura" : " — promised to pay") : "";
+      out.push(mark + " " + label + ": " + (p.name || "—") + (p.phone ? " (" + p.phone + ")" : "") + suffix);
+    });
+    return out;
   }
 
   function parentWaLink(r) {
@@ -510,11 +713,12 @@
         "• " + t("balance", "rw") + ": " + fmtAmount(r.balance),
         "• " + t("deadline", "rw") + ": " + fmtDate(r.deadline, "rw"),
         "• " + t("paymentMethod", "rw") + ": " + methodLabel(r.method, "rw"),
-        "• " + t("parentName", "rw") + ": " + r.parent + " (" + r.phone + ")",
+        "• Ababyeyi n'uwiyemeje kwishyura:"
+      ].concat(waPayerLines(r, "rw").map(function (x) { return "   " + x; })).concat([
         "• " + t("reference", "rw") + ": " + r.ref,
         "",
         "Nshobora kohereza n'ifoto y'inyemezabwishyu nakuweho."
-      ];
+      ]);
     } else {
       lines = [
         "Hello Gatesi Excellence Academy,",
@@ -525,11 +729,12 @@
         "• Outstanding balance: " + fmtAmount(r.balance),
         "• Payment deadline: " + fmtDate(r.deadline, "en"),
         "• Payment method: " + methodLabel(r.method, "en"),
-        "• Parent/Guardian: " + r.parent + " (" + r.phone + ")",
+        "• Parents & who promised to pay:"
+      ].concat(waPayerLines(r, "en").map(function (x) { return "   " + x; })).concat([
         "• Reference: " + r.ref,
         "",
         "I can also attach the downloaded receipt image."
-      ];
+      ]);
     }
     return "https://wa.me/" + schoolWa + "?text=" + encodeURIComponent(lines.join("\n"));
   }
@@ -587,8 +792,18 @@
     g.font = "600 30px " + F;
     rows.forEach(function (row) { rowH.push(Math.max(1, wrapText(g, row[1], W - 2 * M - 470).length) * 40 + 34); });
     g.font = "500 30px " + F;
-    var stLines = wrapText(g, r.statement, W - 2 * M - 70);
-    var H = 330 + 90 + rowH.reduce(function (a, b) { return a + b; }, 0) + 40 + stLines.length * 42 + 50 + 300 + 110;
+    var stLines = wrapText(g, statementFor(r, L), W - 2 * M - 70);
+    var pLines = payerLines(r, L);
+    var pRowH = [];
+    pLines.forEach(function (p) {
+      g.font = "700 29px " + F;
+      var roleLines = wrapText(g, p.role, W - 2 * M - 90).length;
+      g.font = "500 28px " + F;
+      var detLines = wrapText(g, [p.name || "—", p.phone].filter(Boolean).join("  ·  "), W - 2 * M - 90).length;
+      pRowH.push(roleLines * 38 + detLines * 36 + 26);
+    });
+    var payersH = 58 + pRowH.reduce(function (a, b) { return a + b; }, 0);
+    var H = 330 + 90 + rowH.reduce(function (a, b) { return a + b; }, 0) + 36 + payersH + 36 + stLines.length * 42 + 50 + 300 + 110;
     c.width = W; c.height = H;
     g = c.getContext("2d");
     g.fillStyle = "#ffffff"; g.fillRect(0, 0, W, H);
@@ -640,7 +855,49 @@
       y += h;
     });
     g.strokeStyle = "#c9d1e0"; g.lineWidth = 2; g.strokeRect(tx, tableTop, tw, y - tableTop);
-    y += 40;
+    y += 36;
+
+    // parents & payer ticks
+    var pTop = y;
+    g.fillStyle = "#eef3fc"; g.fillRect(tx, y, tw, 58);
+    g.fillStyle = "#0f2a5c"; g.font = "700 27px " + F;
+    g.fillText(t("parentsAndPayers", L).toUpperCase(), tx + 20, y + 38);
+    y += 58;
+    pLines.forEach(function (p, i) {
+      var h = pRowH[i];
+      if (p.ticked) { g.fillStyle = "#f3fbf6"; g.fillRect(tx, y, tw, h); }
+      // checkbox
+      var bs = 36, bx = tx + 22, by = y + 18;
+      g.lineWidth = 3;
+      if (p.ticked) { g.fillStyle = "#1fa855"; roundRect(g, bx, by, bs, bs, 7); g.fill(); }
+      g.strokeStyle = p.ticked ? "#1fa855" : "#8b96a8"; roundRect(g, bx, by, bs, bs, 7); g.stroke();
+      if (p.ticked) {
+        g.strokeStyle = "#ffffff"; g.lineWidth = 5; g.lineCap = "round"; g.lineJoin = "round";
+        g.beginPath(); g.moveTo(bx + 9, by + 19); g.lineTo(bx + 16, by + 26); g.lineTo(bx + 28, by + 11); g.stroke();
+      }
+      var px = tx + 80, yy = y + 44;
+      g.fillStyle = p.ticked ? "#1d2433" : "#5b6577"; g.font = "700 29px " + F;
+      var roleLines = wrapText(g, p.role, tw - 100);
+      roleLines.forEach(function (ln) { g.fillText(ln, px, yy); yy += 38; });
+      if (p.ticked) {
+        var lastW = g.measureText(roleLines[roleLines.length - 1]).width;
+        var badge = t("promisesToPay", L);
+        g.font = "600 22px " + F;
+        var bw = g.measureText(badge).width + 24;
+        var lastBase = yy - 38;
+        if (px + lastW + 16 + bw < tx + tw - 16) {
+          g.fillStyle = "#dff3e6"; roundRect(g, px + lastW + 16, lastBase - 25, bw, 34, 17); g.fill();
+          g.fillStyle = "#146c36"; g.fillText(badge, px + lastW + 28, lastBase);
+        }
+      }
+      yy += 2;
+      g.fillStyle = p.ticked ? "#1d2433" : "#7a8496"; g.font = "500 28px " + F;
+      wrapText(g, [p.name || "—", p.phone].filter(Boolean).join("  ·  "), tw - 100).forEach(function (ln) { g.fillText(ln, px, yy); yy += 36; });
+      y += h;
+      g.strokeStyle = "#e3e7ef"; g.lineWidth = 2; g.beginPath(); g.moveTo(tx, y); g.lineTo(tx + tw, y); g.stroke();
+    });
+    g.strokeStyle = "#c9d1e0"; g.lineWidth = 2; g.strokeRect(tx, pTop, tw, y - pTop);
+    y += 36;
 
     // statement
     var sh = stLines.length * 42 + 36;
@@ -653,7 +910,8 @@
     // signature + meta
     var col2 = W / 2 + 60;
     g.fillStyle = "#5b6577"; g.font = "600 24px " + F;
-    g.fillText(t("parentSignature", L).toUpperCase(), tx, y + 20);
+    fitFont(g, t("sigLabel", L).toUpperCase(), col2 - tx - 30, "600", 24, 14);
+    g.fillText(t("sigLabel", L).toUpperCase(), tx, y + 20);
     if (sig) {
       var maxW = col2 - tx - 40, maxH = 170;
       var s = Math.min(maxW / sig.naturalWidth, maxH / sig.naturalHeight, 1.5);
@@ -661,7 +919,9 @@
       g.drawImage(sig, tx, y + 35 + (maxH - dh) / 2, dw, dh);
     }
     g.strokeStyle = "#333"; g.lineWidth = 2; g.beginPath(); g.moveTo(tx, y + 222); g.lineTo(tx + 420, y + 222); g.stroke();
-    g.fillStyle = "#1d2433"; g.font = "600 28px " + F; g.fillText(r.parent, tx, y + 256);
+    var sn = signerNames(r);
+    fitFont(g, sn, 420, "600", 28, 16);
+    g.fillText(sn, tx, y + 256);
 
     g.fillStyle = "#5b6577"; g.font = "600 24px " + F;
     g.fillText(t("reference", L).toUpperCase(), col2, y + 20);
@@ -724,9 +984,12 @@
   var RECENT_KEY = "gea_fc_recent_links";
   function baseURL() { return location.origin + location.pathname; }
 
+  function greetNames(d) {
+    return [d.father, d.mother].filter(Boolean).join(" / ");
+  }
   function adminMessage(d, link, mode) {
     var rw = [
-      "Muraho" + (d.parent ? " " + d.parent : "") + ",",
+      "Muraho" + (greetNames(d) ? " " + greetNames(d) : "") + ",",
       "",
       "Tubandikiye tubasaba kwemeza no gushyiraho umukono ku ibaruwa y'ubwiyemeze bwo kwishyura amafaranga y'ishuri ya " + d.pupil + (d.cls ? " (" + d.cls + ")" : "") + ".",
       "Umwenda usigaye: " + fmtAmount(d.balance) + " — " + d.term + ".",
@@ -740,7 +1003,7 @@
       "Gatesi Excellence Academy"
     ].join("\n");
     var en = [
-      "Hello" + (d.parent ? " " + d.parent : "") + ",",
+      "Hello" + (greetNames(d) ? " " + greetNames(d) : "") + ",",
       "",
       "We kindly ask you to confirm and sign the fee payment commitment letter for " + d.pupil + (d.cls ? " (" + d.cls + ")" : "") + ".",
       "Outstanding balance: " + fmtAmount(d.balance) + " — " + d.term + ".",
@@ -763,7 +1026,8 @@
     q.set("pupil", d.pupil);
     if (d.cls) q.set("class", d.cls);
     q.set("balance", String(d.balance));
-    if (d.parent) q.set("parent", d.parent);
+    if (d.father) q.set("father", d.father);
+    if (d.mother) q.set("mother", d.mother);
     if (d.term && d.term !== DEFAULT_TERM) q.set("term", d.term);
     q.set("lang", d.lang);
     if (d.wa && d.wa !== SCHOOL.wa) q.set("wa", d.wa);
@@ -801,7 +1065,8 @@
         pupil: $("adPupil").value.trim(),
         cls: $("adClass").value,
         balance: parseAmount($("adBalance").value),
-        parent: $("adParent").value.trim(),
+        father: $("adFather").value.trim(),
+        mother: $("adMother").value.trim(),
         term: $("adTerm").value.trim() || DEFAULT_TERM,
         lang: $("adLang").value,
         wa: digits($("adWa").value) || SCHOOL.wa

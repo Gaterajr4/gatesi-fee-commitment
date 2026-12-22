@@ -56,10 +56,11 @@
     </div>
     <h3 class="receipt-title" data-i18n="receiptTitle">Signed Fee Payment Commitment Receipt</h3>
     <dl class="receipt-grid" id="receiptGrid"></dl>
+    <div class="receipt-payers" id="receiptPayers"></div>
     <div class="receipt-statement" id="receiptStatement"></div>
     <div class="receipt-sign">
       <div>
-        <p class="label" data-i18n="parentSignature">Parent / Guardian Signature</p>
+        <p class="label" data-i18n="sigLabel">Signature of the person(s) promising to pay</p>
         <img id="receiptSigImg" alt="Parent signature" class="sig-img">
         <p class="sig-name" id="receiptSigName"></p>
       </div>
@@ -68,7 +69,7 @@
         <p><span class="label" data-i18n="signedAt">Signed on</span><br><strong id="receiptTime"></strong></p>
       </div>
     </div>
-    <p class="receipt-foot muted small" data-i18n="receiptFoot">This commitment was signed electronically by the parent/guardian named above.</p>
+    <p class="receipt-foot muted small" data-i18n="receiptFoot">This commitment was signed electronically by the person(s) promising to pay named above.</p>
   </section>
 
   <div id="receiptActions" class="actions receipt-actions hidden">
@@ -107,13 +108,66 @@
       </div>
     </section>
 
-    <section class="card">
-      <h2 class="card-title" data-i18n="parentDetails">Parent / Guardian Details</h2>
-      <div class="grid2">
-        <label class="field"><span data-i18n="parentName">Parent / Guardian Full Name</span> <em>*</em>
-          <input type="text" id="inParent" autocomplete="name" maxlength="80"></label>
-        <label class="field"><span data-i18n="parentPhone">Phone Number</span> <em>*</em>
-          <input type="tel" id="inPhone" autocomplete="tel" inputmode="tel" placeholder="07XX XXX XXX" maxlength="20"></label>
+    <section class="card" id="payersCard">
+      <h2 class="card-title" data-i18n="whoPays">Who is promising to pay?</h2>
+      <p class="hint hint-top" data-i18n="whoPaysHint">Tick the person or people who promise to pay. You can tick more than one.</p>
+
+      <div class="payer" data-payer="father">
+        <label class="payer-head">
+          <input type="checkbox" id="tickFather" class="payer-tick">
+          <span class="tick-box" aria-hidden="true"></span>
+          <span class="payer-title"><span data-i18n="father">Father</span></span>
+          <span class="payer-badge" data-i18n="promisesToPay">Promises to pay</span>
+        </label>
+        <div class="grid2 payer-fields">
+          <label class="field"><span data-i18n="fatherName">Father's Full Name</span>
+            <input type="text" id="inFather" autocomplete="off" maxlength="80"></label>
+          <label class="field"><span data-i18n="fatherPhone">Father's Phone Number</span>
+            <input type="tel" id="inFatherPhone" inputmode="tel" placeholder="07XX XXX XXX" maxlength="20"></label>
+        </div>
+      </div>
+
+      <div class="payer" data-payer="mother">
+        <label class="payer-head">
+          <input type="checkbox" id="tickMother" class="payer-tick">
+          <span class="tick-box" aria-hidden="true"></span>
+          <span class="payer-title"><span data-i18n="mother">Mother</span></span>
+          <span class="payer-badge" data-i18n="promisesToPay">Promises to pay</span>
+        </label>
+        <div class="grid2 payer-fields">
+          <label class="field"><span data-i18n="motherName">Mother's Full Name</span>
+            <input type="text" id="inMother" autocomplete="off" maxlength="80"></label>
+          <label class="field"><span data-i18n="motherPhone">Mother's Phone Number</span>
+            <input type="tel" id="inMotherPhone" inputmode="tel" placeholder="07XX XXX XXX" maxlength="20"></label>
+        </div>
+      </div>
+
+      <div class="payer" data-payer="other">
+        <label class="payer-head">
+          <input type="checkbox" id="tickOther" class="payer-tick">
+          <span class="tick-box" aria-hidden="true"></span>
+          <span class="payer-title" data-i18n="otherPerson">Another person promising to pay</span>
+          <span class="payer-badge" data-i18n="promisesToPay">Promises to pay</span>
+        </label>
+        <div class="payer-fields other-fields" id="otherFields">
+          <div class="grid2">
+            <label class="field"><span data-i18n="otherName">Full Name</span> <em>*</em>
+              <input type="text" id="inOther" autocomplete="off" maxlength="80"></label>
+            <label class="field"><span data-i18n="relationship">Relationship to pupil</span> <em>*</em>
+              <input type="text" id="inRelation" list="relationList" maxlength="40" data-i18n-ph="relationPh" placeholder="e.g. Guardian, Uncle, Aunt, Sponsor">
+              <datalist id="relationList">
+                <option value="Guardian" data-i18n-value-rw="Umurera"></option>
+                <option value="Uncle" data-i18n-value-rw="Sewabo / Nyirarume"></option>
+                <option value="Aunt" data-i18n-value-rw="Nyirasenge / Masenge"></option>
+                <option value="Grandparent" data-i18n-value-rw="Sogokuru / Nyogokuru"></option>
+                <option value="Sponsor" data-i18n-value-rw="Umufasha / Umushyigikira"></option>
+                <option value="Sibling" data-i18n-value-rw="Mukuru / Mushiki"></option>
+              </datalist>
+            </label>
+            <label class="field"><span data-i18n="parentPhone">Phone Number</span> <em>*</em>
+              <input type="tel" id="inOtherPhone" inputmode="tel" placeholder="07XX XXX XXX" maxlength="20"></label>
+          </div>
+        </div>
       </div>
     </section>
 
@@ -188,8 +242,10 @@
         </select></label>
       <label class="field"><span data-i18n="balance">Outstanding Balance (RWF)</span> <em>*</em>
         <input type="text" id="adBalance" inputmode="numeric" placeholder="50,000"></label>
-      <label class="field"><span data-i18n="parentNameOpt">Parent Name (optional)</span>
-        <input type="text" id="adParent" maxlength="80"></label>
+      <label class="field"><span data-i18n="fatherNameOpt">Father's Name (optional)</span>
+        <input type="text" id="adFather" maxlength="80" placeholder="Mukamana Jean"></label>
+      <label class="field"><span data-i18n="motherNameOpt">Mother's Name (optional)</span>
+        <input type="text" id="adMother" maxlength="80" placeholder="Uwase Alice"></label>
       <label class="field"><span data-i18n="term">Term</span>
         <input type="text" id="adTerm" value="Term 1, 2026–2027" maxlength="40"></label>
       <label class="field"><span data-i18n="defaultLang">Default Language of the Link</span>

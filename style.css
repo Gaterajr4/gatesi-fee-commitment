@@ -136,4 +136,51 @@ textarea[readonly]{background:#f6f8fc;font-size:.9rem;width:100%}
   main{padding:0;max-width:none}
   .receipt{box-shadow:none;border:2px solid var(--navy);page-break-inside:avoid}
   #adminView{display:none !important}
+  .receipt-head{display:grid;grid-template-columns:auto 1fr auto;align-items:center}
+  .receipt-head > div:not(.stamp){min-width:0}
+  .stamp{margin-left:8px}
+  .receipt-head h2{font-size:1.2rem}
+  .receipt-head .stamp{margin-left:auto}
+  .receipt{padding:14px 16px}
+  .rp-row{padding:6px 10px}
+  .receipt-grid dt,.receipt-grid dd{padding:6px 10px}
+  .receipt-sign{grid-template-columns:1.2fr .8fr}
+  .receipt-statement{margin:8px 0}
+  .receipt-payers{margin:8px 0}
 }
+@media print and (max-width: 600px){
+  .receipt-head{flex-wrap:wrap}
+}
+
+/* ---------- payer ticks ---------- */
+.hint-top{margin:-6px 0 12px}
+.payer{border:1.5px solid var(--line);border-radius:12px;margin-bottom:12px;background:#fff;transition:border-color .2s,background .2s,box-shadow .2s}
+.payer.ticked{border-color:var(--green);background:#f3fbf6;box-shadow:0 0 0 2px rgba(31,168,85,.12)}
+.payer.invalid{border-color:var(--red)}
+.payer-head{display:flex;align-items:center;gap:12px;padding:13px 14px;cursor:pointer;user-select:none}
+.payer-tick{position:absolute;opacity:0;width:1px;height:1px}
+.tick-box{width:26px;height:26px;border:2px solid #9aa5b8;border-radius:7px;background:#fff;flex-shrink:0;display:inline-flex;align-items:center;justify-content:center;transition:all .15s}
+.payer-tick:focus-visible + .tick-box{box-shadow:0 0 0 3px rgba(27,63,133,.25)}
+.payer-tick:checked + .tick-box{background:var(--green);border-color:var(--green)}
+.payer-tick:checked + .tick-box::after{content:"";width:7px;height:13px;border:solid #fff;border-width:0 3px 3px 0;transform:rotate(45deg) translate(-1px,-1px)}
+.payer-title{font-weight:600;flex:1;min-width:0}
+.payer-title small{font-weight:500;color:var(--muted)}
+.payer-badge{display:none;font-size:.72rem;font-weight:700;color:#146c36;background:#dff3e6;border-radius:999px;padding:3px 9px;white-space:nowrap}
+.payer.ticked .payer-badge{display:inline-block}
+.payer-fields{padding:0 14px 14px}
+.other-fields{max-height:0;opacity:0;overflow:hidden;padding-top:0;padding-bottom:0;transition:max-height .3s ease,opacity .25s ease,padding .3s ease}
+.payer.ticked .other-fields{max-height:520px;opacity:1;padding-bottom:14px}
+.req-star{color:var(--red);font-style:normal}
+
+/* ---------- receipt payers ---------- */
+.receipt-payers{margin:12px 0;border:1px solid var(--line);border-radius:10px;overflow:hidden}
+.receipt-payers h4{margin:0;padding:8px 10px;background:#eef3fc;color:var(--navy);font-size:.86rem;text-transform:uppercase;letter-spacing:.03em}
+.rp-row{display:grid;grid-template-columns:30px 1fr;gap:8px;padding:8px 10px;border-top:1px solid var(--line);align-items:start}
+.rp-row .rp-box{width:22px;height:22px;border:2px solid #9aa5b8;border-radius:5px;display:inline-flex;align-items:center;justify-content:center;font-weight:800;color:#fff;font-size:.9rem;line-height:1}
+.rp-row.ticked .rp-box{background:var(--green);border-color:var(--green)}
+.rp-row .rp-role{font-weight:700}
+.rp-row .rp-detail{display:block;font-size:.9rem;color:#333;word-break:break-word}
+.rp-row.ticked .rp-role::after{content:attr(data-promised);font-weight:600;font-size:.74rem;color:#146c36;background:#dff3e6;border-radius:999px;padding:2px 8px;margin-left:6px;white-space:nowrap}
+.rp-row:not(.ticked){color:var(--muted)}
+.legacy-hint{background:#fff6ea;border:1px solid #f6d3a3;border-radius:10px;padding:10px 12px;margin:0 0 12px;font-size:.88rem;display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.chip-small{padding:5px 11px;font-size:.8rem}
